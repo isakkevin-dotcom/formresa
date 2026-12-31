@@ -315,3 +315,50 @@ figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:
  .nutritionData{font-size:.8rem}
  .dish .thumb{width:49px;height:49px}
 }
+
+/* Jobbmat */
+.workButton{display:flex;width:100%;align-items:center;text-align:left;background:#f8f7ff;border:1px solid #e6e1fb;padding:12px 14px;gap:12px;border-radius:15px;color:#382866}
+.workButton:hover{background:#f2effe}
+.workButton span{flex:1}
+.workButton strong{font-size:.98rem}
+.workButton small{margin-top:3px;color:#625b7c;font-size:.84rem}
+.workButton svg{color:var(--purple)}
+.workButton.reminder{margin-top:10px}
+.workRange{border:1px solid var(--border);border-radius:14px;padding:4px;text-align:center;gap:0}
+.workRange .icon{width:44px;height:44px;min-width:44px}
+.workRange small{font-size:.8rem;margin-top:1px}
+.workRange strong{font-size:1.04rem;letter-spacing:-.025em}
+.jobPlan{gap:15px}
+.jobPlan .muted{line-height:1.45;font-size:.88rem}
+.workSaved{display:flex;align-items:center;gap:7px;color:#357152;font-size:.92rem;font-weight:540}
+.workSaved svg{width:19px;height:19px;flex-shrink:0}
+.prepTimes{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.prepSession{border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.prepSession header{display:flex;align-items:center;gap:12px;background:#f4f2ff;color:#382665;padding:12px 14px}
+.prepSession header>span{display:grid;flex:none;place-items:center;background:white;border-radius:11px;width:36px;height:36px;color:var(--purple)}
+.prepSession header svg{width:20px;height:20px}
+.prepSession header h3{font-size:1.02rem}
+.prepSession header small{margin-top:3px;color:#645978;font-size:.84rem}
+.prepSession>p{padding:10px 14px}
+.batch{padding:0 14px}
+.batch+.batch{border-top:1px solid var(--border)}
+.batch summary{display:flex;gap:9px;min-height:64px;cursor:pointer;align-items:center;padding:11px 0;list-style:none}
+.batch summary::-webkit-details-marker{display:none}
+.batch summary span:first-child{min-width:0;flex:1}
+.batch summary small{font-size:.81rem;margin-bottom:3px}
+.batch summary strong{display:block;letter-spacing:-.012em;font-size:.95rem;line-height:1.23;overflow-wrap:anywhere}
+.batch summary svg{width:17px;height:17px;flex:none;color:var(--purple)}
+.batch[open] summary svg{transform:rotate(180deg)}
+.batchCount{color:var(--purple);font-size:.85rem;font-weight:595;white-space:nowrap}
+.batchBody{padding:0 0 15px}
+.batchBody .spaced{font-size:.91rem}
+.batchBody .textbtn{min-height:40px;font-size:.88rem}
+.batchBody .ings{margin-top:2px}
+.batchBody .ings .spaced{min-height:33px;padding:4px 0;font-size:.89rem}
+.batchBody h4{margin:12px 0 3px;font-size:.92rem;color:#362a61}
+.batchBody p{font-size:.925rem;line-height:1.47}
+@media (max-width:380px){
+ .batch,.prepSession header{padding-inline:10px}.batch summary{gap:5px}
+ .workButton{gap:9px;padding-inline:11px}
+ .jobPlan .primary{padding:0 10px;font-size:.925rem}
+}
