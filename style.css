@@ -362,3 +362,23 @@ figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;margin-top:
  .workButton{gap:9px;padding-inline:11px}
  .jobPlan .primary{padding:0 10px;font-size:.925rem}
 }
+
+/* Storkok för tre dagar */
+.boxes{border:1px solid #ded9f8;background:#faf9ff;border-radius:16px;overflow:hidden}
+.potSettings{padding:0 14px 14px;overflow-wrap:anywhere}
+.potToggle svg{color:var(--purple)}
+.potSettings select{min-height:44px;width:100%;min-width:0;max-width:100%;padding-right:34px;text-overflow:ellipsis;font-size:1rem}
+.potToggle{display:flex;padding:14px;width:100%;text-align:left;align-items:center;gap:11px;color:#382866}
+.potToggle span{flex:1}
+.potToggle small{margin-top:3px;font-size:.84rem;color:#625b7c}
+.potToggle i{width:42px;height:25px;border-radius:20px;display:block;padding:3px;background:#a5a4b7;flex:none}
+.potToggle i:after{display:block;content:'';background:#fff;border-radius:50%;width:19px;height:19px;box-shadow:0 1px 3px #36345138}
+.potToggle[aria-checked=true] i{background:var(--purple);color:white;border-color:var(--purple)}
+.potToggle[aria-checked=true] i:after{margin-left:auto}
+.potBatch{background:white;border-top:1px solid var(--border)}
+.potBatch summary strong{font-size:1.05rem}
+.potBatch summary small:last-child{margin:4px 0 0}
+.potPlan>small{padding:5px 14px 12px;background:white}
+.potBatch .batchBody>h4:first-child{margin-top:0}
+.boxAvg{line-height:1.42;color:#504578;font-weight:530;font-size:.86rem}
+.boxInfo{background:#f8f7ff;color:#4f4379;font-size:.9rem;line-height:1.46;padding:12px 14px;border:1px solid #e6e1fb;border-radius:13px}
